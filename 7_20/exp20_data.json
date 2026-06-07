@@ -1,0 +1,230 @@
+{
+  "experiment": "实验20：电化学-电动势测定",
+  "temperature": 27,
+  "constants": {
+    "R": 8.314,
+    "F": 96485,
+    "n": 2,
+    "T_K": 300.15,
+    "RT_nF": 0.012932,
+    "phi_calomel_25": 0.2412,
+    "phi_calomel_t": 0.2399,
+    "phi0_Cu_25": 0.34,
+    "phi0_Cu_t": 0.34
+  },
+  "debye_huckel_params": {
+    "A_25": 0.509,
+    "A_t": 0.5118,
+    "B_25": 32800000,
+    "B_t": 32930000,
+    "ion_size_a_cm": 4e-8,
+    "z_product": 4
+  },
+  "data": [
+    {
+      "m": 0.005,
+      "E_values": [
+        0.02094,
+        0.0203,
+        0.02025
+      ],
+      "E_avg": 0.020497,
+      "d_pct": 1.44,
+      "phi_Cu_exp": 0.26037,
+      "gamma_exp1": 0.4228,
+      "gamma_exp2": 0.7989,
+      "gamma_calc_limiting": 0.5134,
+      "gamma_calc_extended": 0.5701,
+      "gamma_ref_25": 0.53,
+      "phi_calc_exp1": 0.26037,
+      "phi_calc_dh": 0.26424,
+      "phi_calc_ref": 0.26329,
+      "E_calc_exp1": 0.020492,
+      "E_calc_dh": 0.024362,
+      "E_calc_ref": 0.023412
+    },
+    {
+      "m": 0.01,
+      "E_values": [
+        0.02645,
+        0.0266,
+        0.0267
+      ],
+      "E_avg": 0.026583,
+      "d_pct": 0.33,
+      "phi_Cu_exp": 0.26646,
+      "gamma_exp1": 0.3385,
+      "gamma_exp2": 0.6397,
+      "gamma_calc_limiting": 0.3895,
+      "gamma_calc_extended": 0.4741,
+      "gamma_ref_25": 0.41,
+      "phi_calc_exp1": 0.26646,
+      "phi_calc_dh": 0.27082,
+      "phi_calc_ref": 0.26894,
+      "E_calc_exp1": 0.026582,
+      "E_calc_dh": 0.030942,
+      "E_calc_ref": 0.029062
+    },
+    {
+      "m": 0.015,
+      "E_values": [
+        0.03226,
+        0.03216,
+        0.03212
+      ],
+      "E_avg": 0.03218,
+      "d_pct": 0.17,
+      "phi_Cu_exp": 0.27206,
+      "gamma_exp1": 0.348,
+      "gamma_exp2": 0.6576,
+      "gamma_calc_limiting": 0.3151,
+      "gamma_calc_extended": 0.4177,
+      "gamma_ref_25": 0.34,
+      "phi_calc_exp1": 0.27206,
+      "phi_calc_dh": 0.27442,
+      "phi_calc_ref": 0.27176,
+      "E_calc_exp1": 0.032182,
+      "E_calc_dh": 0.034542,
+      "E_calc_ref": 0.031882
+    },
+    {
+      "m": 0.02,
+      "E_values": [
+        0.03526,
+        0.03515,
+        0.03505
+      ],
+      "E_avg": 0.035153,
+      "d_pct": 0.2,
+      "phi_Cu_exp": 0.27503,
+      "gamma_exp1": 0.3284,
+      "gamma_exp2": 0.6205,
+      "gamma_calc_limiting": 0.2636,
+      "gamma_calc_extended": 0.3785,
+      "gamma_ref_25": 0.31,
+      "phi_calc_exp1": 0.27503,
+      "phi_calc_dh": 0.27687,
+      "phi_calc_ref": 0.27429,
+      "E_calc_exp1": 0.035152,
+      "E_calc_dh": 0.036992,
+      "E_calc_ref": 0.034412
+    },
+    {
+      "m": 0.05,
+      "E_values": [
+        0.0406,
+        0.0406,
+        0.0406
+      ],
+      "E_avg": 0.0406,
+      "d_pct": 0,
+      "phi_Cu_exp": 0.28048,
+      "gamma_exp1": 0.2002,
+      "gamma_exp2": 0.3783,
+      "gamma_calc_limiting": 0.1214,
+      "gamma_calc_extended": 0.2653,
+      "gamma_ref_25": 0.21,
+      "phi_calc_exp1": 0.28048,
+      "phi_calc_dh": 0.28412,
+      "phi_calc_ref": 0.2811,
+      "E_calc_exp1": 0.040602,
+      "E_calc_dh": 0.044242,
+      "E_calc_ref": 0.041222
+    },
+    {
+      "m": 0.08,
+      "E_values": [
+        0.046,
+        0.04593,
+        0.04587
+      ],
+      "E_avg": 0.045933,
+      "d_pct": 0.1,
+      "phi_Cu_exp": 0.28581,
+      "gamma_exp1": 0.189,
+      "gamma_exp2": 0.3571,
+      "gamma_calc_limiting": 0.0695,
+      "gamma_calc_extended": 0.2169,
+      "gamma_ref_25": 0.16,
+      "phi_calc_exp1": 0.28581,
+      "phi_calc_dh": 0.28759,
+      "phi_calc_ref": 0.28366,
+      "E_calc_exp1": 0.045932,
+      "E_calc_dh": 0.047712,
+      "E_calc_ref": 0.043782
+    },
+    {
+      "m": 0.1,
+      "E_values": [
+        0.0473,
+        0.0474,
+        0.04735
+      ],
+      "E_avg": 0.04735,
+      "d_pct": 0.07,
+      "phi_Cu_exp": 0.28723,
+      "gamma_exp1": 0.1687,
+      "gamma_exp2": 0.3188,
+      "gamma_calc_limiting": 0.0507,
+      "gamma_calc_extended": 0.1966,
+      "gamma_ref_25": 0.16,
+      "phi_calc_exp1": 0.28723,
+      "phi_calc_dh": 0.28921,
+      "phi_calc_ref": 0.28654,
+      "E_calc_exp1": 0.047352,
+      "E_calc_dh": 0.049332,
+      "E_calc_ref": 0.046662
+    }
+  ],
+  "nernst_extrapolation": {
+    "points": [
+      {
+        "x": 0.07071,
+        "y": 0.328887,
+        "m": 0.005,
+        "y_fit": 0.328363
+      },
+      {
+        "x": 0.1,
+        "y": 0.326013,
+        "m": 0.01,
+        "y_fit": 0.326943
+      },
+      {
+        "x": 0.12247,
+        "y": 0.32637,
+        "m": 0.015,
+        "y_fit": 0.325854
+      },
+      {
+        "x": 0.14142,
+        "y": 0.325619,
+        "m": 0.02,
+        "y_fit": 0.324935
+      },
+      {
+        "x": 0.22361,
+        "y": 0.31922,
+        "m": 0.05,
+        "y_fit": 0.320951
+      },
+      {
+        "x": 0.28284,
+        "y": 0.318472,
+        "m": 0.08,
+        "y_fit": 0.31808
+      },
+      {
+        "x": 0.31623,
+        "y": 0.317007,
+        "m": 0.1,
+        "y_fit": 0.316462
+      }
+    ],
+    "fit_slope": -0.048471,
+    "fit_intercept": 0.33179,
+    "r2": 0.959868,
+    "phi0_extrap": 0.3318,
+    "phi0_ref": 0.34
+  }
+}
