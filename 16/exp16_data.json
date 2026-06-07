@@ -1,562 +1,109 @@
-[
-  {
-    "id": "A4-1",
-    "t0": 101.57,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 147.56,
-        "eta_r": 1.4528,
-        "eta_sp": 0.4528,
-        "eta_sp_c": 0.09055,
-        "ln_eta_r_c": 0.07469
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 130.3,
-        "eta_r": 1.2829,
-        "eta_sp": 0.2829,
-        "eta_sp_c": 0.07543,
-        "ln_eta_r_c": 0.06642
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 121.98,
-        "eta_r": 1.2009,
-        "eta_sp": 0.2009,
-        "eta_sp_c": 0.06697,
-        "ln_eta_r_c": 0.06103
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 115.63,
-        "eta_r": 1.1384,
-        "eta_sp": 0.1384,
-        "eta_sp_c": 0.06458,
-        "ln_eta_r_c": 0.06049
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 111.76,
-        "eta_r": 1.1003,
-        "eta_sp": 0.1003,
-        "eta_sp_c": 0.06019,
-        "ln_eta_r_c": 0.05736
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.008847,
-      "intercept": 0.04401,
-      "r2": 0.95497
+{
+  "experiment": "实验16 黏度法测定聚乙烯醇摩尔质量",
+  "temperature": 30,
+  "t0": 90.86,
+  "c0": 5,
+  "V0": 15,
+  "alpha": 0.64,
+  "K": 0.0666,
+  "points": [
+    {
+      "idx": 1,
+      "c_prime": 1,
+      "c": 5,
+      "t_bar": 132.83,
+      "t1": 132.88,
+      "t2": 132.86,
+      "t3": 132.75,
+      "eta_r": 1.4619,
+      "eta_sp": 0.4619,
+      "ln_eta_r": 0.3798,
+      "eta_sp_c": 0.4619,
+      "ln_eta_r_c": 0.3798,
+      "xls_ok_sp": true,
+      "xls_ok_ln": true
     },
-    "fit_ln": {
-      "slope": 0.005,
-      "intercept": 0.04844,
-      "r2": 0.94556
+    {
+      "idx": 2,
+      "c_prime": 0.6667,
+      "c": 3.333,
+      "t_bar": 117.48,
+      "t1": 117.41,
+      "t2": 117.4,
+      "t3": 117.62,
+      "eta_r": 1.2929,
+      "eta_sp": 0.2929,
+      "ln_eta_r": 0.2569,
+      "eta_sp_c": 0.4394,
+      "ln_eta_r_c": 0.3854,
+      "xls_ok_sp": true,
+      "xls_ok_ln": true
     },
-    "eta_intrinsic": 0.04401,
-    "eta_intrinsic_ln": 0.04844,
-    "M_eta": 25494,
-    "M_eta_sci": "2.5e+4"
+    {
+      "idx": 3,
+      "c_prime": 0.5,
+      "c": 2.5,
+      "t_bar": 110.69,
+      "t1": 110.78,
+      "t2": 110.55,
+      "t3": 110.73,
+      "eta_r": 1.2182,
+      "eta_sp": 0.2182,
+      "ln_eta_r": 0.1974,
+      "eta_sp_c": 0.4364,
+      "ln_eta_r_c": 0.3948,
+      "xls_ok_sp": true,
+      "xls_ok_ln": true
+    },
+    {
+      "idx": 4,
+      "c_prime": 0.3333,
+      "c": 1.667,
+      "t_bar": 103.47,
+      "t1": 103.28,
+      "t2": 103.46,
+      "t3": 103.66,
+      "eta_r": 1.1387,
+      "eta_sp": 0.1387,
+      "ln_eta_r": 0.1299,
+      "eta_sp_c": 0.4162,
+      "ln_eta_r_c": 0.3898,
+      "xls_ok_sp": true,
+      "xls_ok_ln": true
+    },
+    {
+      "idx": 5,
+      "c_prime": 0.25,
+      "c": 1.25,
+      "t_bar": 100.39,
+      "t1": 100.5,
+      "t2": 100.47,
+      "t3": 100.19,
+      "eta_r": 1.1048,
+      "eta_sp": 0.1048,
+      "ln_eta_r": 0.0997,
+      "eta_sp_c": 0.4194,
+      "ln_eta_r_c": 0.3988,
+      "xls_ok_sp": true,
+      "xls_ok_ln": true
+    }
+  ],
+  "fit_sp": {
+    "intercept": 0.4017,
+    "slope": 0.0599,
+    "r2": 0.95158
   },
-  {
-    "id": "A4-2",
-    "t0": 100.84,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 147.63,
-        "eta_r": 1.464,
-        "eta_sp": 0.464,
-        "eta_sp_c": 0.09281,
-        "ln_eta_r_c": 0.07624
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 130.29,
-        "eta_r": 1.292,
-        "eta_sp": 0.292,
-        "eta_sp_c": 0.07788,
-        "ln_eta_r_c": 0.06833
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 121.74,
-        "eta_r": 1.2073,
-        "eta_sp": 0.2073,
-        "eta_sp_c": 0.0691,
-        "ln_eta_r_c": 0.06279
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 114.2,
-        "eta_r": 1.1325,
-        "eta_sp": 0.1325,
-        "eta_sp_c": 0.06181,
-        "ln_eta_r_c": 0.05805
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 110.65,
-        "eta_r": 1.0973,
-        "eta_sp": 0.0973,
-        "eta_sp_c": 0.05839,
-        "ln_eta_r_c": 0.05572
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.010398,
-      "intercept": 0.03964,
-      "r2": 0.99086
-    },
-    "fit_ln": {
-      "slope": 0.006238,
-      "intercept": 0.04481,
-      "r2": 0.99674
-    },
-    "eta_intrinsic": 0.03964,
-    "eta_intrinsic_ln": 0.04481,
-    "M_eta": 21648,
-    "M_eta_sci": "2.2e+4"
+  "fit_ln": {
+    "intercept": 0.402,
+    "slope": -0.0224,
+    "r2": 0.79151
   },
-  {
-    "id": "A4-3",
-    "t0": 101.9,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 148.14,
-        "eta_r": 1.4538,
-        "eta_sp": 0.4538,
-        "eta_sp_c": 0.09076,
-        "ln_eta_r_c": 0.07483
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 130.67,
-        "eta_r": 1.2823,
-        "eta_sp": 0.2823,
-        "eta_sp_c": 0.07529,
-        "ln_eta_r_c": 0.06632
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 122.71,
-        "eta_r": 1.2042,
-        "eta_sp": 0.2042,
-        "eta_sp_c": 0.06807,
-        "ln_eta_r_c": 0.06194
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 114.7,
-        "eta_r": 1.1256,
-        "eta_sp": 0.1256,
-        "eta_sp_c": 0.05862,
-        "ln_eta_r_c": 0.05522
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 111.37,
-        "eta_r": 1.0929,
-        "eta_sp": 0.0929,
-        "eta_sp_c": 0.05576,
-        "ln_eta_r_c": 0.05332
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.010609,
-      "intercept": 0.03668,
-      "r2": 0.99342
-    },
-    "fit_ln": {
-      "slope": 0.006575,
-      "intercept": 0.04187,
-      "r2": 0.99685
-    },
-    "eta_intrinsic": 0.03668,
-    "eta_intrinsic_ln": 0.04187,
-    "M_eta": 19179,
-    "M_eta_sci": "1.9e+4"
-  },
-  {
-    "id": "A4-4",
-    "t0": 101.44,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 147.82,
-        "eta_r": 1.4572,
-        "eta_sp": 0.4572,
-        "eta_sp_c": 0.09145,
-        "ln_eta_r_c": 0.07531
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 131.76,
-        "eta_r": 1.2989,
-        "eta_sp": 0.2989,
-        "eta_sp_c": 0.0797,
-        "ln_eta_r_c": 0.06973
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 121.64,
-        "eta_r": 1.1992,
-        "eta_sp": 0.1992,
-        "eta_sp_c": 0.06639,
-        "ln_eta_r_c": 0.06054
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 114.64,
-        "eta_r": 1.1301,
-        "eta_sp": 0.1301,
-        "eta_sp_c": 0.06073,
-        "ln_eta_r_c": 0.05709
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 110.35,
-        "eta_r": 1.0878,
-        "eta_sp": 0.0878,
-        "eta_sp_c": 0.05268,
-        "ln_eta_r_c": 0.0505
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.011567,
-      "intercept": 0.0342,
-      "r2": 0.98443
-    },
-    "fit_ln": {
-      "slope": 0.007359,
-      "intercept": 0.03973,
-      "r2": 0.96537
-    },
-    "eta_intrinsic": 0.0342,
-    "eta_intrinsic_ln": 0.03973,
-    "M_eta": 17185,
-    "M_eta_sci": "1.7e+4"
-  },
-  {
-    "id": "A4-5",
-    "t0": 90.86,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 132.83,
-        "eta_r": 1.4619,
-        "eta_sp": 0.4619,
-        "eta_sp_c": 0.09238,
-        "ln_eta_r_c": 0.07595
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 117.48,
-        "eta_r": 1.2929,
-        "eta_sp": 0.2929,
-        "eta_sp_c": 0.07812,
-        "ln_eta_r_c": 0.06851
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 110.69,
-        "eta_r": 1.2182,
-        "eta_sp": 0.2182,
-        "eta_sp_c": 0.07274,
-        "ln_eta_r_c": 0.06579
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 103.47,
-        "eta_r": 1.1387,
-        "eta_sp": 0.1387,
-        "eta_sp_c": 0.06475,
-        "ln_eta_r_c": 0.06063
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 100.39,
-        "eta_r": 1.1049,
-        "eta_sp": 0.1049,
-        "eta_sp_c": 0.06291,
-        "ln_eta_r_c": 0.05983
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.008908,
-      "intercept": 0.04646,
-      "r2": 0.98521
-    },
-    "fit_ln": {
-      "slope": 0.004925,
-      "intercept": 0.05082,
-      "r2": 0.98783
-    },
-    "eta_intrinsic": 0.04646,
-    "eta_intrinsic_ln": 0.05082,
-    "M_eta": 27741,
-    "M_eta_sci": "2.8e+4"
-  },
-  {
-    "id": "A4-6",
-    "t0": 101.49,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 147.24,
-        "eta_r": 1.4508,
-        "eta_sp": 0.4508,
-        "eta_sp_c": 0.09015,
-        "ln_eta_r_c": 0.07442
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 130.56,
-        "eta_r": 1.2864,
-        "eta_sp": 0.2864,
-        "eta_sp_c": 0.07637,
-        "ln_eta_r_c": 0.06716
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 122.12,
-        "eta_r": 1.2032,
-        "eta_sp": 0.2032,
-        "eta_sp_c": 0.06775,
-        "ln_eta_r_c": 0.06167
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 115.69,
-        "eta_r": 1.1399,
-        "eta_sp": 0.1399,
-        "eta_sp_c": 0.06528,
-        "ln_eta_r_c": 0.0611
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 111.71,
-        "eta_r": 1.1007,
-        "eta_sp": 0.1007,
-        "eta_sp_c": 0.06044,
-        "ln_eta_r_c": 0.05759
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.008664,
-      "intercept": 0.04504,
-      "r2": 0.96508
-    },
-    "fit_ln": {
-      "slope": 0.004852,
-      "intercept": 0.04929,
-      "r2": 0.95578
-    },
-    "eta_intrinsic": 0.04504,
-    "eta_intrinsic_ln": 0.04929,
-    "M_eta": 26426,
-    "M_eta_sci": "2.6e+4"
-  },
-  {
-    "id": "A4-7",
-    "t0": 101.24,
-    "points": [
-      {
-        "idx": 1,
-        "V_add": 0,
-        "V_total": 15,
-        "c_prime": 1,
-        "c": 5,
-        "t_bar": 148.85,
-        "eta_r": 1.4703,
-        "eta_sp": 0.4703,
-        "eta_sp_c": 0.09405,
-        "ln_eta_r_c": 0.07709
-      },
-      {
-        "idx": 2,
-        "V_add": 5,
-        "V_total": 20,
-        "c_prime": 0.75,
-        "c": 3.75,
-        "t_bar": 130.35,
-        "eta_r": 1.2876,
-        "eta_sp": 0.2876,
-        "eta_sp_c": 0.07668,
-        "ln_eta_r_c": 0.0674
-      },
-      {
-        "idx": 3,
-        "V_add": 5,
-        "V_total": 25,
-        "c_prime": 0.6,
-        "c": 3,
-        "t_bar": 125.72,
-        "eta_r": 1.2418,
-        "eta_sp": 0.2418,
-        "eta_sp_c": 0.08059,
-        "ln_eta_r_c": 0.07218
-      },
-      {
-        "idx": 4,
-        "V_add": 10,
-        "V_total": 35,
-        "c_prime": 0.4286,
-        "c": 2.1429,
-        "t_bar": 114.93,
-        "eta_r": 1.1353,
-        "eta_sp": 0.1353,
-        "eta_sp_c": 0.06312,
-        "ln_eta_r_c": 0.0592
-      },
-      {
-        "idx": 5,
-        "V_add": 10,
-        "V_total": 45,
-        "c_prime": 0.3333,
-        "c": 1.6667,
-        "t_bar": 110.94,
-        "eta_r": 1.0958,
-        "eta_sp": 0.0958,
-        "eta_sp_c": 0.05749,
-        "ln_eta_r_c": 0.0549
-      }
-    ],
-    "fit_sp": {
-      "slope": 0.010444,
-      "intercept": 0.04189,
-      "r2": 0.90743
-    },
-    "fit_ln": {
-      "slope": 0.006242,
-      "intercept": 0.04673,
-      "r2": 0.82183
-    },
-    "eta_intrinsic": 0.04189,
-    "eta_intrinsic_ln": 0.04673,
-    "M_eta": 23595,
-    "M_eta_sci": "2.4e+4"
+  "eta_intrinsic": 0.08034,
+  "eta_intrinsic_ln": 0.08041,
+  "M_eta": 65282,
+  "M_eta_sci": "6.5e+4",
+  "issues": {
+    "vsolvent_mismatch": "Excel V_solvent [0,5,5,10,10] 与 c' [1,2/3,1/2,1/3,1/4] 不匹配，以 c' 为准",
+    "t0_note": "t₀ = 90.86s，若模板溶剂为 ~116s 则偏低，但相对计算应不受影响"
   }
-]
+}
